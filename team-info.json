@@ -1,0 +1,33 @@
+{
+    "team_name": "combative lemurs",
+    "students": [
+        {
+            "student_id": "k12341560",
+            "first_name": "Mihael",
+            "last_name": "Spanovic",
+            "email": "span.mihael@mail.com",
+            "github_user": "Mihael283"
+        },
+        {
+            "student_id": "k12341557",
+            "first_name": "Marko",
+            "last_name": "Mamic",
+            "email": "marko.mamic0608@gmail.com",
+            "github_user": "markomamic22"
+        },
+        {
+            "student_id": "K12452497",
+            "first_name": "Chibuzor Anthony",
+            "last_name": "Okenwa",
+            "email": "chibuzoranthonyokenwa@mail.com",
+            "github_user": "RucksollyTech"
+        },
+        {
+            "student_id": "K12452496",
+            "first_name": "Ineye Faith",
+            "last_name": "Alabo",
+            "email": "faithalabo18@mail.com",
+            "github_user": "ineala14"
+        }
+    ]
+}
